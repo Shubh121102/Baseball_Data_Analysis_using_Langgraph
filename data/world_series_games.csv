@@ -1,0 +1,8 @@
+game_id,date,game_type,series_description,game_number,home_team,away_team,home_score,away_score,status,venue,winning_team,losing_team
+813027,2025-10-24,World Series,World Series,1,Toronto Blue Jays,Los Angeles Dodgers,11.0,4.0,Final,Rogers Centre,Toronto Blue Jays,Los Angeles Dodgers
+813026,2025-10-25,World Series,World Series,2,Toronto Blue Jays,Los Angeles Dodgers,1.0,5.0,Final,Rogers Centre,Los Angeles Dodgers,Toronto Blue Jays
+813032,2025-10-27,World Series,World Series,3,Los Angeles Dodgers,Toronto Blue Jays,6.0,5.0,Final,Dodger Stadium,Los Angeles Dodgers,Toronto Blue Jays
+813023,2025-10-28,World Series,World Series,4,Los Angeles Dodgers,Toronto Blue Jays,2.0,6.0,Final,Dodger Stadium,Toronto Blue Jays,Los Angeles Dodgers
+813022,2025-10-29,World Series,World Series,5,Los Angeles Dodgers,Toronto Blue Jays,,,Scheduled,Dodger Stadium,,
+813025,2025-10-31,World Series,World Series,6,Toronto Blue Jays,Los Angeles Dodgers,,,Scheduled,Rogers Centre,,
+813024,2025-11-01,World Series,World Series,7,Toronto Blue Jays,Los Angeles Dodgers,,,Scheduled,Rogers Centre,,

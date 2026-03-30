@@ -1,0 +1,44 @@
+game_id,date,game_type,series_description,game_number,home_team,away_team,home_score,away_score,status,venue,winning_team,losing_team
+813071,2025-10-01,Wild Card,Wild Card,2,Cleveland Guardians,Detroit Tigers,6.0,1.0,Final,Progressive Field,Cleveland Guardians,Detroit Tigers
+813064,2025-10-01,Wild Card,Wild Card,2,Chicago Cubs,San Diego Padres,0.0,3.0,Final,Wrigley Field,San Diego Padres,Chicago Cubs
+813070,2025-10-01,Wild Card,Wild Card,2,New York Yankees,Boston Red Sox,4.0,3.0,Final,Yankee Stadium,New York Yankees,Boston Red Sox
+813068,2025-10-01,Wild Card,Wild Card,2,Los Angeles Dodgers,Cincinnati Reds,8.0,4.0,Final,Dodger Stadium,Los Angeles Dodgers,Cincinnati Reds
+813073,2025-10-02,Wild Card,Wild Card,3,Cleveland Guardians,Detroit Tigers,3.0,6.0,Final,Progressive Field,Detroit Tigers,Cleveland Guardians
+813059,2025-10-02,Wild Card,Wild Card,3,Chicago Cubs,San Diego Padres,3.0,1.0,Final,Wrigley Field,Chicago Cubs,San Diego Padres
+813065,2025-10-02,Wild Card,Wild Card,3,New York Yankees,Boston Red Sox,4.0,0.0,Final,Yankee Stadium,New York Yankees,Boston Red Sox
+813051,2025-10-04,Division Series,Division Series,1,Philadelphia Phillies,Los Angeles Dodgers,3.0,5.0,Final,Citizens Bank Park,Los Angeles Dodgers,Philadelphia Phillies
+813058,2025-10-04,Division Series,Division Series,1,Seattle Mariners,Detroit Tigers,2.0,3.0,Final,T-Mobile Park,Detroit Tigers,Seattle Mariners
+813047,2025-10-04,Division Series,Division Series,1,Milwaukee Brewers,Chicago Cubs,9.0,3.0,Final,American Family Field,Milwaukee Brewers,Chicago Cubs
+813063,2025-10-04,Division Series,Division Series,1,Toronto Blue Jays,New York Yankees,10.0,1.0,Final,Rogers Centre,Toronto Blue Jays,New York Yankees
+813062,2025-10-05,Division Series,Division Series,2,Toronto Blue Jays,New York Yankees,13.0,7.0,Final,Rogers Centre,Toronto Blue Jays,New York Yankees
+813057,2025-10-05,Division Series,Division Series,2,Seattle Mariners,Detroit Tigers,3.0,2.0,Final,T-Mobile Park,Seattle Mariners,Detroit Tigers
+813052,2025-10-06,Division Series,Division Series,2,Philadelphia Phillies,Los Angeles Dodgers,3.0,4.0,Final,Citizens Bank Park,Los Angeles Dodgers,Philadelphia Phillies
+813048,2025-10-06,Division Series,Division Series,2,Milwaukee Brewers,Chicago Cubs,7.0,3.0,Final,American Family Field,Milwaukee Brewers,Chicago Cubs
+813056,2025-10-07,Division Series,Division Series,3,Detroit Tigers,Seattle Mariners,4.0,8.0,Final,Comerica Park,Seattle Mariners,Detroit Tigers
+813061,2025-10-07,Division Series,Division Series,3,New York Yankees,Toronto Blue Jays,9.0,6.0,Final,Yankee Stadium,New York Yankees,Toronto Blue Jays
+813041,2025-10-08,Division Series,Division Series,3,Los Angeles Dodgers,Philadelphia Phillies,2.0,8.0,Final,Dodger Stadium,Philadelphia Phillies,Los Angeles Dodgers
+813055,2025-10-08,Division Series,Division Series,4,Detroit Tigers,Seattle Mariners,9.0,3.0,Final,Comerica Park,Detroit Tigers,Seattle Mariners
+813049,2025-10-08,Division Series,Division Series,3,Chicago Cubs,Milwaukee Brewers,4.0,3.0,Final,Wrigley Field,Chicago Cubs,Milwaukee Brewers
+813060,2025-10-08,Division Series,Division Series,4,New York Yankees,Toronto Blue Jays,2.0,5.0,Final,Yankee Stadium,Toronto Blue Jays,New York Yankees
+813050,2025-10-09,Division Series,Division Series,4,Chicago Cubs,Milwaukee Brewers,6.0,0.0,Final,Wrigley Field,Chicago Cubs,Milwaukee Brewers
+813042,2025-10-09,Division Series,Division Series,4,Los Angeles Dodgers,Philadelphia Phillies,2.0,1.0,Final,Dodger Stadium,Los Angeles Dodgers,Philadelphia Phillies
+813054,2025-10-10,Division Series,Division Series,5,Seattle Mariners,Detroit Tigers,3.0,2.0,Final,T-Mobile Park,Seattle Mariners,Detroit Tigers
+813046,2025-10-11,Division Series,Division Series,5,Milwaukee Brewers,Chicago Cubs,3.0,1.0,Final,American Family Field,Milwaukee Brewers,Chicago Cubs
+813040,2025-10-12,Championship Series,League Championship Series,1,Toronto Blue Jays,Seattle Mariners,1.0,3.0,Final,Rogers Centre,Seattle Mariners,Toronto Blue Jays
+813044,2025-10-13,Championship Series,League Championship Series,2,Toronto Blue Jays,Seattle Mariners,3.0,10.0,Final,Rogers Centre,Seattle Mariners,Toronto Blue Jays
+813036,2025-10-13,Championship Series,League Championship Series,1,Milwaukee Brewers,Los Angeles Dodgers,1.0,2.0,Final,American Family Field,Los Angeles Dodgers,Milwaukee Brewers
+813034,2025-10-14,Championship Series,League Championship Series,2,Milwaukee Brewers,Los Angeles Dodgers,1.0,5.0,Final,American Family Field,Los Angeles Dodgers,Milwaukee Brewers
+813043,2025-10-15,Championship Series,League Championship Series,3,Seattle Mariners,Toronto Blue Jays,4.0,13.0,Final,T-Mobile Park,Toronto Blue Jays,Seattle Mariners
+813033,2025-10-16,Championship Series,League Championship Series,3,Los Angeles Dodgers,Milwaukee Brewers,3.0,1.0,Final,Dodger Stadium,Los Angeles Dodgers,Milwaukee Brewers
+813035,2025-10-16,Championship Series,League Championship Series,4,Seattle Mariners,Toronto Blue Jays,2.0,8.0,Final,T-Mobile Park,Toronto Blue Jays,Seattle Mariners
+813031,2025-10-17,Championship Series,League Championship Series,4,Los Angeles Dodgers,Milwaukee Brewers,5.0,1.0,Final,Dodger Stadium,Los Angeles Dodgers,Milwaukee Brewers
+813039,2025-10-17,Championship Series,League Championship Series,5,Seattle Mariners,Toronto Blue Jays,6.0,2.0,Final,T-Mobile Park,Seattle Mariners,Toronto Blue Jays
+813038,2025-10-19,Championship Series,League Championship Series,6,Toronto Blue Jays,Seattle Mariners,6.0,2.0,Final,Rogers Centre,Toronto Blue Jays,Seattle Mariners
+813037,2025-10-20,Championship Series,League Championship Series,7,Toronto Blue Jays,Seattle Mariners,4.0,3.0,Final,Rogers Centre,Toronto Blue Jays,Seattle Mariners
+813027,2025-10-24,World Series,World Series,1,Toronto Blue Jays,Los Angeles Dodgers,11.0,4.0,Final,Rogers Centre,Toronto Blue Jays,Los Angeles Dodgers
+813026,2025-10-25,World Series,World Series,2,Toronto Blue Jays,Los Angeles Dodgers,1.0,5.0,Final,Rogers Centre,Los Angeles Dodgers,Toronto Blue Jays
+813032,2025-10-27,World Series,World Series,3,Los Angeles Dodgers,Toronto Blue Jays,6.0,5.0,Final,Dodger Stadium,Los Angeles Dodgers,Toronto Blue Jays
+813023,2025-10-28,World Series,World Series,4,Los Angeles Dodgers,Toronto Blue Jays,2.0,6.0,Final,Dodger Stadium,Toronto Blue Jays,Los Angeles Dodgers
+813022,2025-10-29,World Series,World Series,5,Los Angeles Dodgers,Toronto Blue Jays,,,Scheduled,Dodger Stadium,,
+813025,2025-10-31,World Series,World Series,6,Toronto Blue Jays,Los Angeles Dodgers,,,Scheduled,Rogers Centre,,
+813024,2025-11-01,World Series,World Series,7,Toronto Blue Jays,Los Angeles Dodgers,,,Scheduled,Rogers Centre,,

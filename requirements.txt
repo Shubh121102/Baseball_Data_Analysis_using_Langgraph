@@ -1,0 +1,10 @@
+langchain
+langchain-experimental
+langchain-groq
+langchain-core
+pandas
+typing-extensions
+langgraph
+python-dotenv
+tabulate
+langchain-google-genai

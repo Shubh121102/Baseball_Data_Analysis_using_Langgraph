@@ -1,0 +1,322 @@
+game_id,date,game_type,home_team,away_team,home_score,away_score,status,venue,winning_team,losing_team
+778563,2025-03-18,Regular Season,Chicago Cubs,Los Angeles Dodgers,1.0,4.0,Final,Tokyo Dome,Los Angeles Dodgers,Chicago Cubs
+778564,2025-03-19,Regular Season,Chicago Cubs,Los Angeles Dodgers,3.0,6.0,Final,Tokyo Dome,Los Angeles Dodgers,Chicago Cubs
+778556,2025-03-27,Regular Season,Toronto Blue Jays,Baltimore Orioles,2.0,12.0,Final,Rogers Centre,Baltimore Orioles,Toronto Blue Jays
+778546,2025-03-27,Regular Season,Los Angeles Dodgers,Detroit Tigers,5.0,4.0,Final,Dodger Stadium,Los Angeles Dodgers,Detroit Tigers
+778544,2025-03-28,Regular Season,Los Angeles Dodgers,Detroit Tigers,8.0,5.0,Final,Dodger Stadium,Los Angeles Dodgers,Detroit Tigers
+778549,2025-03-28,Regular Season,Toronto Blue Jays,Baltimore Orioles,8.0,2.0,Final,Rogers Centre,Toronto Blue Jays,Baltimore Orioles
+778536,2025-03-29,Regular Season,Toronto Blue Jays,Baltimore Orioles,5.0,9.0,Final,Rogers Centre,Baltimore Orioles,Toronto Blue Jays
+778533,2025-03-29,Regular Season,Los Angeles Dodgers,Detroit Tigers,7.0,3.0,Final,Dodger Stadium,Los Angeles Dodgers,Detroit Tigers
+778525,2025-03-30,Regular Season,Toronto Blue Jays,Baltimore Orioles,3.0,1.0,Final,Rogers Centre,Toronto Blue Jays,Baltimore Orioles
+778500,2025-03-31,Regular Season,Los Angeles Dodgers,Atlanta Braves,6.0,1.0,Final,Dodger Stadium,Los Angeles Dodgers,Atlanta Braves
+778507,2025-03-31,Regular Season,Toronto Blue Jays,Washington Nationals,5.0,2.0,Final,Rogers Centre,Toronto Blue Jays,Washington Nationals
+778487,2025-04-01,Regular Season,Los Angeles Dodgers,Atlanta Braves,3.0,1.0,Final,Dodger Stadium,Los Angeles Dodgers,Atlanta Braves
+778491,2025-04-01,Regular Season,Toronto Blue Jays,Washington Nationals,5.0,3.0,Final,Rogers Centre,Toronto Blue Jays,Washington Nationals
+778472,2025-04-02,Regular Season,Los Angeles Dodgers,Atlanta Braves,6.0,5.0,Final,Dodger Stadium,Los Angeles Dodgers,Atlanta Braves
+778478,2025-04-02,Regular Season,Toronto Blue Jays,Washington Nationals,4.0,2.0,Final,Rogers Centre,Toronto Blue Jays,Washington Nationals
+778465,2025-04-04,Regular Season,New York Mets,Toronto Blue Jays,5.0,0.0,Final,Citi Field,New York Mets,Toronto Blue Jays
+778459,2025-04-04,Regular Season,Philadelphia Phillies,Los Angeles Dodgers,3.0,2.0,Final,Citizens Bank Park,Philadelphia Phillies,Los Angeles Dodgers
+778446,2025-04-05,Regular Season,New York Mets,Toronto Blue Jays,3.0,2.0,Final,Citi Field,New York Mets,Toronto Blue Jays
+778448,2025-04-05,Regular Season,Philadelphia Phillies,Los Angeles Dodgers,1.0,3.0,Final,Citizens Bank Park,Los Angeles Dodgers,Philadelphia Phillies
+778435,2025-04-06,Regular Season,New York Mets,Toronto Blue Jays,2.0,1.0,Final,Citi Field,New York Mets,Toronto Blue Jays
+778434,2025-04-06,Regular Season,Philadelphia Phillies,Los Angeles Dodgers,8.0,7.0,Final,Citizens Bank Park,Philadelphia Phillies,Los Angeles Dodgers
+778426,2025-04-07,Regular Season,Boston Red Sox,Toronto Blue Jays,2.0,6.0,Final,Fenway Park,Toronto Blue Jays,Boston Red Sox
+778418,2025-04-07,Regular Season,Washington Nationals,Los Angeles Dodgers,6.0,4.0,Final,Nationals Park,Washington Nationals,Los Angeles Dodgers
+778404,2025-04-08,Regular Season,Boston Red Sox,Toronto Blue Jays,1.0,6.0,Final,Fenway Park,Toronto Blue Jays,Boston Red Sox
+778409,2025-04-08,Regular Season,Washington Nationals,Los Angeles Dodgers,8.0,2.0,Final,Nationals Park,Washington Nationals,Los Angeles Dodgers
+778386,2025-04-09,Regular Season,Boston Red Sox,Toronto Blue Jays,1.0,2.0,Final,Fenway Park,Toronto Blue Jays,Boston Red Sox
+778392,2025-04-09,Regular Season,Washington Nationals,Los Angeles Dodgers,5.0,6.0,Final,Nationals Park,Los Angeles Dodgers,Washington Nationals
+778377,2025-04-10,Regular Season,Boston Red Sox,Toronto Blue Jays,4.0,3.0,Final,Fenway Park,Boston Red Sox,Toronto Blue Jays
+778356,2025-04-11,Regular Season,Los Angeles Dodgers,Chicago Cubs,3.0,0.0,Final,Dodger Stadium,Los Angeles Dodgers,Chicago Cubs
+778362,2025-04-12,Regular Season,Baltimore Orioles,Toronto Blue Jays,5.0,4.0,Final,Oriole Park at Camden Yards,Baltimore Orioles,Toronto Blue Jays
+778345,2025-04-12,Regular Season,Los Angeles Dodgers,Chicago Cubs,0.0,16.0,Final,Dodger Stadium,Chicago Cubs,Los Angeles Dodgers
+778344,2025-04-13,Regular Season,Baltimore Orioles,Toronto Blue Jays,6.0,7.0,Final,Oriole Park at Camden Yards,Toronto Blue Jays,Baltimore Orioles
+778331,2025-04-13,Regular Season,Los Angeles Dodgers,Chicago Cubs,2.0,4.0,Final,Dodger Stadium,Chicago Cubs,Los Angeles Dodgers
+778326,2025-04-14,Regular Season,Los Angeles Dodgers,Colorado Rockies,5.0,3.0,Final,Dodger Stadium,Los Angeles Dodgers,Colorado Rockies
+778322,2025-04-14,Regular Season,Toronto Blue Jays,Atlanta Braves,4.0,8.0,Final,Rogers Centre,Atlanta Braves,Toronto Blue Jays
+778302,2025-04-15,Regular Season,Los Angeles Dodgers,Colorado Rockies,6.0,2.0,Final,Dodger Stadium,Los Angeles Dodgers,Colorado Rockies
+778311,2025-04-15,Regular Season,Toronto Blue Jays,Atlanta Braves,6.0,3.0,Final,Rogers Centre,Toronto Blue Jays,Atlanta Braves
+778297,2025-04-16,Regular Season,Toronto Blue Jays,Atlanta Braves,3.0,1.0,Final,Rogers Centre,Toronto Blue Jays,Atlanta Braves
+778287,2025-04-16,Regular Season,Los Angeles Dodgers,Colorado Rockies,8.0,7.0,Final,Dodger Stadium,Los Angeles Dodgers,Colorado Rockies
+778273,2025-04-18,Regular Season,Toronto Blue Jays,Seattle Mariners,3.0,1.0,Final,Rogers Centre,Toronto Blue Jays,Seattle Mariners
+778263,2025-04-18,Regular Season,Texas Rangers,Los Angeles Dodgers,0.0,3.0,Final,Globe Life Field,Los Angeles Dodgers,Texas Rangers
+778251,2025-04-19,Regular Season,Texas Rangers,Los Angeles Dodgers,4.0,3.0,Final,Globe Life Field,Texas Rangers,Los Angeles Dodgers
+778258,2025-04-19,Regular Season,Toronto Blue Jays,Seattle Mariners,4.0,8.0,Final,Rogers Centre,Seattle Mariners,Toronto Blue Jays
+778241,2025-04-20,Regular Season,Toronto Blue Jays,Seattle Mariners,3.0,8.0,Final,Rogers Centre,Seattle Mariners,Toronto Blue Jays
+778234,2025-04-20,Regular Season,Texas Rangers,Los Angeles Dodgers,0.0,1.0,Final,Globe Life Field,Los Angeles Dodgers,Texas Rangers
+778231,2025-04-21,Regular Season,Houston Astros,Toronto Blue Jays,7.0,0.0,Final,Daikin Park,Houston Astros,Toronto Blue Jays
+778220,2025-04-22,Regular Season,Chicago Cubs,Los Angeles Dodgers,11.0,10.0,Final,Wrigley Field,Chicago Cubs,Los Angeles Dodgers
+778217,2025-04-22,Regular Season,Houston Astros,Toronto Blue Jays,5.0,1.0,Final,Daikin Park,Houston Astros,Toronto Blue Jays
+778205,2025-04-23,Regular Season,Chicago Cubs,Los Angeles Dodgers,7.0,6.0,Final,Wrigley Field,Chicago Cubs,Los Angeles Dodgers
+778200,2025-04-23,Regular Season,Houston Astros,Toronto Blue Jays,3.0,1.0,Final,Daikin Park,Houston Astros,Toronto Blue Jays
+778176,2025-04-25,Regular Season,Los Angeles Dodgers,Pittsburgh Pirates,0.0,3.0,Final,Dodger Stadium,Pittsburgh Pirates,Los Angeles Dodgers
+778185,2025-04-25,Regular Season,New York Yankees,Toronto Blue Jays,2.0,4.0,Final,Yankee Stadium,Toronto Blue Jays,New York Yankees
+778163,2025-04-26,Regular Season,Los Angeles Dodgers,Pittsburgh Pirates,8.0,4.0,Final,Dodger Stadium,Los Angeles Dodgers,Pittsburgh Pirates
+778145,2025-04-27,Regular Season,Los Angeles Dodgers,Pittsburgh Pirates,9.0,2.0,Final,Dodger Stadium,Los Angeles Dodgers,Pittsburgh Pirates
+778156,2025-04-27,Regular Season,New York Yankees,Toronto Blue Jays,11.0,2.0,Final,Yankee Stadium,New York Yankees,Toronto Blue Jays
+778170,2025-04-27,Regular Season,New York Yankees,Toronto Blue Jays,,,Postponed,Yankee Stadium,,
+778132,2025-04-28,Regular Season,Los Angeles Dodgers,Miami Marlins,7.0,6.0,Final,Dodger Stadium,Los Angeles Dodgers,Miami Marlins
+778123,2025-04-29,Regular Season,Los Angeles Dodgers,Miami Marlins,15.0,2.0,Final,Dodger Stadium,Los Angeles Dodgers,Miami Marlins
+778127,2025-04-29,Regular Season,Toronto Blue Jays,Boston Red Sox,2.0,10.0,Final,Rogers Centre,Boston Red Sox,Toronto Blue Jays
+778109,2025-04-30,Regular Season,Los Angeles Dodgers,Miami Marlins,12.0,7.0,Final,Dodger Stadium,Los Angeles Dodgers,Miami Marlins
+778114,2025-04-30,Regular Season,Toronto Blue Jays,Boston Red Sox,7.0,6.0,Final,Rogers Centre,Toronto Blue Jays,Boston Red Sox
+778095,2025-05-01,Regular Season,Toronto Blue Jays,Boston Red Sox,4.0,2.0,Final,Rogers Centre,Toronto Blue Jays,Boston Red Sox
+778092,2025-05-02,Regular Season,Atlanta Braves,Los Angeles Dodgers,1.0,2.0,Final,Truist Park,Los Angeles Dodgers,Atlanta Braves
+778081,2025-05-02,Regular Season,Toronto Blue Jays,Cleveland Guardians,5.0,3.0,Final,Rogers Centre,Toronto Blue Jays,Cleveland Guardians
+778076,2025-05-03,Regular Season,Atlanta Braves,Los Angeles Dodgers,3.0,10.0,Final,Truist Park,Los Angeles Dodgers,Atlanta Braves
+778064,2025-05-03,Regular Season,Toronto Blue Jays,Cleveland Guardians,3.0,5.0,Final,Rogers Centre,Cleveland Guardians,Toronto Blue Jays
+778060,2025-05-04,Regular Season,Atlanta Braves,Los Angeles Dodgers,4.0,3.0,Final,Truist Park,Atlanta Braves,Los Angeles Dodgers
+778056,2025-05-04,Regular Season,Toronto Blue Jays,Cleveland Guardians,4.0,5.0,Final,Rogers Centre,Cleveland Guardians,Toronto Blue Jays
+778047,2025-05-05,Regular Season,Miami Marlins,Los Angeles Dodgers,4.0,7.0,Final,loanDepot park,Los Angeles Dodgers,Miami Marlins
+778035,2025-05-06,Regular Season,Miami Marlins,Los Angeles Dodgers,5.0,4.0,Final,loanDepot park,Miami Marlins,Los Angeles Dodgers
+778025,2025-05-06,Regular Season,Los Angeles Angels,Toronto Blue Jays,8.0,3.0,Final,Angel Stadium,Los Angeles Angels,Toronto Blue Jays
+778017,2025-05-07,Regular Season,Miami Marlins,Los Angeles Dodgers,1.0,10.0,Final,loanDepot park,Los Angeles Dodgers,Miami Marlins
+778009,2025-05-07,Regular Season,Los Angeles Angels,Toronto Blue Jays,5.0,4.0,Final,Angel Stadium,Los Angeles Angels,Toronto Blue Jays
+778000,2025-05-08,Regular Season,Los Angeles Angels,Toronto Blue Jays,5.0,8.0,Final,Angel Stadium,Toronto Blue Jays,Los Angeles Angels
+777999,2025-05-08,Regular Season,Arizona Diamondbacks,Los Angeles Dodgers,5.0,3.0,Final,Chase Field,Arizona Diamondbacks,Los Angeles Dodgers
+777984,2025-05-09,Regular Season,Seattle Mariners,Toronto Blue Jays,3.0,6.0,Final,T-Mobile Park,Toronto Blue Jays,Seattle Mariners
+777988,2025-05-09,Regular Season,Arizona Diamondbacks,Los Angeles Dodgers,11.0,14.0,Final,Chase Field,Los Angeles Dodgers,Arizona Diamondbacks
+777975,2025-05-10,Regular Season,Arizona Diamondbacks,Los Angeles Dodgers,3.0,0.0,Final,Chase Field,Arizona Diamondbacks,Los Angeles Dodgers
+777970,2025-05-10,Regular Season,Seattle Mariners,Toronto Blue Jays,3.0,6.0,Final,T-Mobile Park,Toronto Blue Jays,Seattle Mariners
+777958,2025-05-11,Regular Season,Seattle Mariners,Toronto Blue Jays,1.0,9.0,Final,T-Mobile Park,Toronto Blue Jays,Seattle Mariners
+777954,2025-05-11,Regular Season,Arizona Diamondbacks,Los Angeles Dodgers,1.0,8.0,Final,Chase Field,Los Angeles Dodgers,Arizona Diamondbacks
+777935,2025-05-13,Regular Season,Toronto Blue Jays,Tampa Bay Rays,9.0,11.0,Final,Rogers Centre,Tampa Bay Rays,Toronto Blue Jays
+777937,2025-05-13,Regular Season,Los Angeles Dodgers,Athletics,1.0,11.0,Final,Dodger Stadium,Athletics,Los Angeles Dodgers
+777923,2025-05-14,Regular Season,Toronto Blue Jays,Tampa Bay Rays,3.0,1.0,Final,Rogers Centre,Toronto Blue Jays,Tampa Bay Rays
+777917,2025-05-14,Regular Season,Los Angeles Dodgers,Athletics,9.0,3.0,Final,Dodger Stadium,Los Angeles Dodgers,Athletics
+777913,2025-05-15,Regular Season,Toronto Blue Jays,Tampa Bay Rays,3.0,8.0,Final,Rogers Centre,Tampa Bay Rays,Toronto Blue Jays
+777946,2025-05-15,Regular Season,Los Angeles Dodgers,Athletics,19.0,2.0,Final,Dodger Stadium,Los Angeles Dodgers,Athletics
+777906,2025-05-16,Regular Season,Toronto Blue Jays,Detroit Tigers,4.0,5.0,Final,Rogers Centre,Detroit Tigers,Toronto Blue Jays
+777899,2025-05-16,Regular Season,Los Angeles Dodgers,Los Angeles Angels,2.0,6.0,Final,Dodger Stadium,Los Angeles Angels,Los Angeles Dodgers
+777886,2025-05-17,Regular Season,Toronto Blue Jays,Detroit Tigers,2.0,1.0,Final,Rogers Centre,Toronto Blue Jays,Detroit Tigers
+777884,2025-05-17,Regular Season,Los Angeles Dodgers,Los Angeles Angels,9.0,11.0,Final,Dodger Stadium,Los Angeles Angels,Los Angeles Dodgers
+777866,2025-05-18,Regular Season,Los Angeles Dodgers,Los Angeles Angels,4.0,6.0,Final,Dodger Stadium,Los Angeles Angels,Los Angeles Dodgers
+777871,2025-05-18,Regular Season,Toronto Blue Jays,Detroit Tigers,2.0,3.0,Final,Rogers Centre,Detroit Tigers,Toronto Blue Jays
+777854,2025-05-19,Regular Season,Los Angeles Dodgers,Arizona Diamondbacks,5.0,9.0,Final,Dodger Stadium,Arizona Diamondbacks,Los Angeles Dodgers
+777838,2025-05-20,Regular Season,Los Angeles Dodgers,Arizona Diamondbacks,4.0,3.0,Final,Dodger Stadium,Los Angeles Dodgers,Arizona Diamondbacks
+777845,2025-05-20,Regular Season,Toronto Blue Jays,San Diego Padres,3.0,0.0,Final,Rogers Centre,Toronto Blue Jays,San Diego Padres
+777837,2025-05-21,Regular Season,Toronto Blue Jays,San Diego Padres,14.0,0.0,Final,Rogers Centre,Toronto Blue Jays,San Diego Padres
+777824,2025-05-21,Regular Season,Los Angeles Dodgers,Arizona Diamondbacks,3.0,1.0,Final,Dodger Stadium,Los Angeles Dodgers,Arizona Diamondbacks
+777816,2025-05-22,Regular Season,Toronto Blue Jays,San Diego Padres,7.0,6.0,Final,Rogers Centre,Toronto Blue Jays,San Diego Padres
+777810,2025-05-23,Regular Season,Tampa Bay Rays,Toronto Blue Jays,3.0,1.0,Final,George M. Steinbrenner Field,Tampa Bay Rays,Toronto Blue Jays
+777808,2025-05-23,Regular Season,New York Mets,Los Angeles Dodgers,5.0,7.0,Final,Citi Field,Los Angeles Dodgers,New York Mets
+777795,2025-05-24,Regular Season,Tampa Bay Rays,Toronto Blue Jays,3.0,1.0,Final,George M. Steinbrenner Field,Tampa Bay Rays,Toronto Blue Jays
+777789,2025-05-24,Regular Season,New York Mets,Los Angeles Dodgers,5.0,2.0,Final,Citi Field,New York Mets,Los Angeles Dodgers
+777775,2025-05-25,Regular Season,Tampa Bay Rays,Toronto Blue Jays,13.0,0.0,Final,George M. Steinbrenner Field,Tampa Bay Rays,Toronto Blue Jays
+777773,2025-05-25,Regular Season,New York Mets,Los Angeles Dodgers,3.0,1.0,Final,Citi Field,New York Mets,Los Angeles Dodgers
+777759,2025-05-26,Regular Season,Texas Rangers,Toronto Blue Jays,1.0,2.0,Final,Globe Life Field,Toronto Blue Jays,Texas Rangers
+777769,2025-05-26,Regular Season,Cleveland Guardians,Los Angeles Dodgers,2.0,7.0,Final,Progressive Field,Los Angeles Dodgers,Cleveland Guardians
+777753,2025-05-27,Regular Season,Cleveland Guardians,Los Angeles Dodgers,5.0,9.0,Final,Progressive Field,Los Angeles Dodgers,Cleveland Guardians
+777741,2025-05-27,Regular Season,Texas Rangers,Toronto Blue Jays,2.0,0.0,Final,Globe Life Field,Texas Rangers,Toronto Blue Jays
+777724,2025-05-28,Regular Season,Texas Rangers,Toronto Blue Jays,0.0,2.0,Final,Globe Life Field,Toronto Blue Jays,Texas Rangers
+777739,2025-05-28,Regular Season,Cleveland Guardians,Los Angeles Dodgers,7.0,4.0,Final,Progressive Field,Cleveland Guardians,Los Angeles Dodgers
+777727,2025-05-29,Regular Season,Toronto Blue Jays,Athletics,12.0,0.0,Final,Rogers Centre,Toronto Blue Jays,Athletics
+777716,2025-05-30,Regular Season,Toronto Blue Jays,Athletics,11.0,7.0,Final,Rogers Centre,Toronto Blue Jays,Athletics
+777708,2025-05-30,Regular Season,Los Angeles Dodgers,New York Yankees,8.0,5.0,Final,Dodger Stadium,Los Angeles Dodgers,New York Yankees
+777701,2025-05-31,Regular Season,Toronto Blue Jays,Athletics,8.0,7.0,Final,Rogers Centre,Toronto Blue Jays,Athletics
+777698,2025-05-31,Regular Season,Los Angeles Dodgers,New York Yankees,18.0,2.0,Final,Dodger Stadium,Los Angeles Dodgers,New York Yankees
+777682,2025-06-01,Regular Season,Los Angeles Dodgers,New York Yankees,3.0,7.0,Final,Dodger Stadium,New York Yankees,Los Angeles Dodgers
+777685,2025-06-01,Regular Season,Toronto Blue Jays,Athletics,8.0,4.0,Final,Rogers Centre,Toronto Blue Jays,Athletics
+777675,2025-06-02,Regular Season,Los Angeles Dodgers,New York Mets,3.0,4.0,Final,Dodger Stadium,New York Mets,Los Angeles Dodgers
+777657,2025-06-03,Regular Season,Los Angeles Dodgers,New York Mets,6.0,5.0,Final,Dodger Stadium,Los Angeles Dodgers,New York Mets
+777665,2025-06-03,Regular Season,Toronto Blue Jays,Philadelphia Phillies,3.0,8.0,Final,Rogers Centre,Philadelphia Phillies,Toronto Blue Jays
+777638,2025-06-04,Regular Season,Los Angeles Dodgers,New York Mets,1.0,6.0,Final,Dodger Stadium,New York Mets,Los Angeles Dodgers
+777651,2025-06-04,Regular Season,Toronto Blue Jays,Philadelphia Phillies,2.0,1.0,Final,Rogers Centre,Toronto Blue Jays,Philadelphia Phillies
+777637,2025-06-05,Regular Season,Toronto Blue Jays,Philadelphia Phillies,9.0,1.0,Final,Rogers Centre,Toronto Blue Jays,Philadelphia Phillies
+777631,2025-06-05,Regular Season,Los Angeles Dodgers,New York Mets,6.0,5.0,Final,Dodger Stadium,Los Angeles Dodgers,New York Mets
+777620,2025-06-06,Regular Season,St. Louis Cardinals,Los Angeles Dodgers,5.0,0.0,Final,Busch Stadium,St. Louis Cardinals,Los Angeles Dodgers
+777615,2025-06-06,Regular Season,Minnesota Twins,Toronto Blue Jays,4.0,6.0,Final,Target Field,Toronto Blue Jays,Minnesota Twins
+777601,2025-06-07,Regular Season,St. Louis Cardinals,Los Angeles Dodgers,2.0,1.0,Final,Busch Stadium,St. Louis Cardinals,Los Angeles Dodgers
+777600,2025-06-07,Regular Season,Minnesota Twins,Toronto Blue Jays,4.0,5.0,Final,Target Field,Toronto Blue Jays,Minnesota Twins
+777585,2025-06-08,Regular Season,Minnesota Twins,Toronto Blue Jays,6.0,3.0,Final,Target Field,Minnesota Twins,Toronto Blue Jays
+777582,2025-06-08,Regular Season,St. Louis Cardinals,Los Angeles Dodgers,3.0,7.0,Final,Busch Stadium,Los Angeles Dodgers,St. Louis Cardinals
+777579,2025-06-09,Regular Season,San Diego Padres,Los Angeles Dodgers,7.0,8.0,Final,Petco Park,Los Angeles Dodgers,San Diego Padres
+777581,2025-06-09,Regular Season,St. Louis Cardinals,Toronto Blue Jays,4.0,5.0,Final,Busch Stadium,Toronto Blue Jays,St. Louis Cardinals
+777560,2025-06-10,Regular Season,San Diego Padres,Los Angeles Dodgers,11.0,1.0,Final,Petco Park,San Diego Padres,Los Angeles Dodgers
+777558,2025-06-10,Regular Season,St. Louis Cardinals,Toronto Blue Jays,9.0,10.0,Final,Busch Stadium,Toronto Blue Jays,St. Louis Cardinals
+777543,2025-06-11,Regular Season,San Diego Padres,Los Angeles Dodgers,2.0,5.0,Final,Petco Park,Los Angeles Dodgers,San Diego Padres
+777545,2025-06-11,Regular Season,St. Louis Cardinals,Toronto Blue Jays,2.0,5.0,Final,Busch Stadium,Toronto Blue Jays,St. Louis Cardinals
+777522,2025-06-13,Regular Season,Los Angeles Dodgers,San Francisco Giants,2.0,6.0,Final,Dodger Stadium,San Francisco Giants,Los Angeles Dodgers
+777531,2025-06-13,Regular Season,Philadelphia Phillies,Toronto Blue Jays,8.0,0.0,Final,Citizens Bank Park,Philadelphia Phillies,Toronto Blue Jays
+777509,2025-06-14,Regular Season,Philadelphia Phillies,Toronto Blue Jays,3.0,2.0,Final,Citizens Bank Park,Philadelphia Phillies,Toronto Blue Jays
+777506,2025-06-14,Regular Season,Los Angeles Dodgers,San Francisco Giants,11.0,5.0,Final,Dodger Stadium,Los Angeles Dodgers,San Francisco Giants
+777499,2025-06-15,Regular Season,Philadelphia Phillies,Toronto Blue Jays,11.0,4.0,Final,Citizens Bank Park,Philadelphia Phillies,Toronto Blue Jays
+777498,2025-06-15,Regular Season,Los Angeles Dodgers,San Francisco Giants,5.0,4.0,Final,Dodger Stadium,Los Angeles Dodgers,San Francisco Giants
+777490,2025-06-16,Regular Season,Los Angeles Dodgers,San Diego Padres,6.0,3.0,Final,Dodger Stadium,Los Angeles Dodgers,San Diego Padres
+777479,2025-06-17,Regular Season,Toronto Blue Jays,Arizona Diamondbacks,5.0,4.0,Final,Rogers Centre,Toronto Blue Jays,Arizona Diamondbacks
+777471,2025-06-17,Regular Season,Los Angeles Dodgers,San Diego Padres,8.0,6.0,Final,Dodger Stadium,Los Angeles Dodgers,San Diego Padres
+777462,2025-06-18,Regular Season,Toronto Blue Jays,Arizona Diamondbacks,8.0,1.0,Final,Rogers Centre,Toronto Blue Jays,Arizona Diamondbacks
+777457,2025-06-18,Regular Season,Los Angeles Dodgers,San Diego Padres,4.0,3.0,Final,Dodger Stadium,Los Angeles Dodgers,San Diego Padres
+777448,2025-06-19,Regular Season,Toronto Blue Jays,Arizona Diamondbacks,5.0,9.0,Final,Rogers Centre,Arizona Diamondbacks,Toronto Blue Jays
+777442,2025-06-19,Regular Season,Los Angeles Dodgers,San Diego Padres,3.0,5.0,Final,Dodger Stadium,San Diego Padres,Los Angeles Dodgers
+777427,2025-06-20,Regular Season,Los Angeles Dodgers,Washington Nationals,6.0,5.0,Final,Dodger Stadium,Los Angeles Dodgers,Washington Nationals
+777435,2025-06-20,Regular Season,Toronto Blue Jays,Chicago White Sox,1.0,7.0,Final,Rogers Centre,Chicago White Sox,Toronto Blue Jays
+777418,2025-06-21,Regular Season,Toronto Blue Jays,Chicago White Sox,7.0,1.0,Final,Rogers Centre,Toronto Blue Jays,Chicago White Sox
+777416,2025-06-21,Regular Season,Los Angeles Dodgers,Washington Nationals,3.0,7.0,Final,Dodger Stadium,Washington Nationals,Los Angeles Dodgers
+777398,2025-06-22,Regular Season,Los Angeles Dodgers,Washington Nationals,13.0,7.0,Final,Dodger Stadium,Los Angeles Dodgers,Washington Nationals
+777408,2025-06-22,Regular Season,Toronto Blue Jays,Chicago White Sox,2.0,4.0,Final,Rogers Centre,Chicago White Sox,Toronto Blue Jays
+777379,2025-06-24,Regular Season,Colorado Rockies,Los Angeles Dodgers,7.0,9.0,Final,Coors Field,Los Angeles Dodgers,Colorado Rockies
+777384,2025-06-24,Regular Season,Cleveland Guardians,Toronto Blue Jays,6.0,10.0,Final,Progressive Field,Toronto Blue Jays,Cleveland Guardians
+777358,2025-06-25,Regular Season,Colorado Rockies,Los Angeles Dodgers,1.0,8.0,Final,Coors Field,Los Angeles Dodgers,Colorado Rockies
+777368,2025-06-25,Regular Season,Cleveland Guardians,Toronto Blue Jays,5.0,4.0,Final,Progressive Field,Cleveland Guardians,Toronto Blue Jays
+777354,2025-06-26,Regular Season,Cleveland Guardians,Toronto Blue Jays,0.0,6.0,Final,Progressive Field,Toronto Blue Jays,Cleveland Guardians
+777344,2025-06-26,Regular Season,Colorado Rockies,Los Angeles Dodgers,1.0,3.0,Final,Coors Field,Los Angeles Dodgers,Colorado Rockies
+777345,2025-06-27,Regular Season,Boston Red Sox,Toronto Blue Jays,0.0,9.0,Final,Fenway Park,Toronto Blue Jays,Boston Red Sox
+777335,2025-06-27,Regular Season,Kansas City Royals,Los Angeles Dodgers,4.0,5.0,Final,Kauffman Stadium,Los Angeles Dodgers,Kansas City Royals
+777319,2025-06-28,Regular Season,Kansas City Royals,Los Angeles Dodgers,9.0,5.0,Final,Kauffman Stadium,Kansas City Royals,Los Angeles Dodgers
+777323,2025-06-28,Regular Season,Boston Red Sox,Toronto Blue Jays,15.0,1.0,Final,Fenway Park,Boston Red Sox,Toronto Blue Jays
+777310,2025-06-29,Regular Season,Boston Red Sox,Toronto Blue Jays,3.0,5.0,Final,Fenway Park,Toronto Blue Jays,Boston Red Sox
+777304,2025-06-29,Regular Season,Kansas City Royals,Los Angeles Dodgers,1.0,5.0,Final,Kauffman Stadium,Los Angeles Dodgers,Kansas City Royals
+777295,2025-06-30,Regular Season,Toronto Blue Jays,New York Yankees,5.0,4.0,Final,Rogers Centre,Toronto Blue Jays,New York Yankees
+777283,2025-07-01,Regular Season,Toronto Blue Jays,New York Yankees,12.0,5.0,Final,Rogers Centre,Toronto Blue Jays,New York Yankees
+777280,2025-07-01,Regular Season,Los Angeles Dodgers,Chicago White Sox,6.0,1.0,Final,Dodger Stadium,Los Angeles Dodgers,Chicago White Sox
+777274,2025-07-02,Regular Season,Toronto Blue Jays,New York Yankees,11.0,9.0,Final,Rogers Centre,Toronto Blue Jays,New York Yankees
+777267,2025-07-02,Regular Season,Los Angeles Dodgers,Chicago White Sox,5.0,4.0,Final,Dodger Stadium,Los Angeles Dodgers,Chicago White Sox
+777260,2025-07-03,Regular Season,Toronto Blue Jays,New York Yankees,8.0,5.0,Final,Rogers Centre,Toronto Blue Jays,New York Yankees
+777253,2025-07-03,Regular Season,Los Angeles Dodgers,Chicago White Sox,6.0,2.0,Final,Dodger Stadium,Los Angeles Dodgers,Chicago White Sox
+777235,2025-07-04,Regular Season,Los Angeles Dodgers,Houston Astros,1.0,18.0,Final,Dodger Stadium,Houston Astros,Los Angeles Dodgers
+777242,2025-07-04,Regular Season,Toronto Blue Jays,Los Angeles Angels,4.0,3.0,Final,Rogers Centre,Toronto Blue Jays,Los Angeles Angels
+777231,2025-07-05,Regular Season,Toronto Blue Jays,Los Angeles Angels,4.0,3.0,Final,Rogers Centre,Toronto Blue Jays,Los Angeles Angels
+777221,2025-07-05,Regular Season,Los Angeles Dodgers,Houston Astros,4.0,6.0,Final,Dodger Stadium,Houston Astros,Los Angeles Dodgers
+777214,2025-07-06,Regular Season,Toronto Blue Jays,Los Angeles Angels,3.0,2.0,Final,Rogers Centre,Toronto Blue Jays,Los Angeles Angels
+777206,2025-07-06,Regular Season,Los Angeles Dodgers,Houston Astros,1.0,5.0,Final,Dodger Stadium,Houston Astros,Los Angeles Dodgers
+777212,2025-07-07,Regular Season,Chicago White Sox,Toronto Blue Jays,4.0,8.0,Final,Rate Field,Toronto Blue Jays,Chicago White Sox
+777201,2025-07-07,Regular Season,Milwaukee Brewers,Los Angeles Dodgers,9.0,1.0,Final,American Family Field,Milwaukee Brewers,Los Angeles Dodgers
+777188,2025-07-08,Regular Season,Chicago White Sox,Toronto Blue Jays,1.0,6.0,Completed Early,Rate Field,,
+777193,2025-07-08,Regular Season,Milwaukee Brewers,Los Angeles Dodgers,3.0,1.0,Final,American Family Field,Milwaukee Brewers,Los Angeles Dodgers
+777175,2025-07-09,Regular Season,Milwaukee Brewers,Los Angeles Dodgers,3.0,2.0,Final,American Family Field,Milwaukee Brewers,Los Angeles Dodgers
+777172,2025-07-09,Regular Season,Chicago White Sox,Toronto Blue Jays,2.0,1.0,Final,Rate Field,Chicago White Sox,Toronto Blue Jays
+777152,2025-07-11,Regular Season,Athletics,Toronto Blue Jays,6.0,7.0,Final,Sutter Health Park,Toronto Blue Jays,Athletics
+777143,2025-07-11,Regular Season,San Francisco Giants,Los Angeles Dodgers,8.0,7.0,Final,Oracle Park,San Francisco Giants,Los Angeles Dodgers
+777127,2025-07-12,Regular Season,San Francisco Giants,Los Angeles Dodgers,1.0,2.0,Final,Oracle Park,Los Angeles Dodgers,San Francisco Giants
+777132,2025-07-12,Regular Season,Athletics,Toronto Blue Jays,4.0,3.0,Final,Sutter Health Park,Athletics,Toronto Blue Jays
+777119,2025-07-13,Regular Season,San Francisco Giants,Los Angeles Dodgers,2.0,5.0,Final,Oracle Park,Los Angeles Dodgers,San Francisco Giants
+777116,2025-07-13,Regular Season,Athletics,Toronto Blue Jays,6.0,3.0,Final,Sutter Health Park,Athletics,Toronto Blue Jays
+777103,2025-07-18,Regular Season,Los Angeles Dodgers,Milwaukee Brewers,0.0,2.0,Final,Dodger Stadium,Milwaukee Brewers,Los Angeles Dodgers
+777108,2025-07-18,Regular Season,Toronto Blue Jays,San Francisco Giants,4.0,0.0,Final,Rogers Centre,Toronto Blue Jays,San Francisco Giants
+777085,2025-07-19,Regular Season,Los Angeles Dodgers,Milwaukee Brewers,7.0,8.0,Final,Dodger Stadium,Milwaukee Brewers,Los Angeles Dodgers
+777094,2025-07-19,Regular Season,Toronto Blue Jays,San Francisco Giants,6.0,3.0,Final,Rogers Centre,Toronto Blue Jays,San Francisco Giants
+777070,2025-07-20,Regular Season,Los Angeles Dodgers,Milwaukee Brewers,5.0,6.0,Final,Dodger Stadium,Milwaukee Brewers,Los Angeles Dodgers
+777079,2025-07-20,Regular Season,Toronto Blue Jays,San Francisco Giants,8.0,6.0,Final,Rogers Centre,Toronto Blue Jays,San Francisco Giants
+777051,2025-07-21,Regular Season,Los Angeles Dodgers,Minnesota Twins,5.0,2.0,Final,Dodger Stadium,Los Angeles Dodgers,Minnesota Twins
+777066,2025-07-21,Regular Season,Toronto Blue Jays,New York Yankees,4.0,1.0,Final,Rogers Centre,Toronto Blue Jays,New York Yankees
+777046,2025-07-22,Regular Season,Toronto Blue Jays,New York Yankees,4.0,5.0,Final,Rogers Centre,New York Yankees,Toronto Blue Jays
+777039,2025-07-22,Regular Season,Los Angeles Dodgers,Minnesota Twins,7.0,10.0,Final,Dodger Stadium,Minnesota Twins,Los Angeles Dodgers
+777027,2025-07-23,Regular Season,Toronto Blue Jays,New York Yankees,8.0,4.0,Final,Rogers Centre,Toronto Blue Jays,New York Yankees
+777022,2025-07-23,Regular Season,Los Angeles Dodgers,Minnesota Twins,4.0,3.0,Final,Dodger Stadium,Los Angeles Dodgers,Minnesota Twins
+777021,2025-07-24,Regular Season,Detroit Tigers,Toronto Blue Jays,4.0,11.0,Final,Comerica Park,Toronto Blue Jays,Detroit Tigers
+777016,2025-07-25,Regular Season,Detroit Tigers,Toronto Blue Jays,2.0,6.0,Final,Comerica Park,Toronto Blue Jays,Detroit Tigers
+777012,2025-07-25,Regular Season,Boston Red Sox,Los Angeles Dodgers,2.0,5.0,Final,Fenway Park,Los Angeles Dodgers,Boston Red Sox
+776998,2025-07-26,Regular Season,Boston Red Sox,Los Angeles Dodgers,4.0,2.0,Final,Fenway Park,Boston Red Sox,Los Angeles Dodgers
+777003,2025-07-26,Regular Season,Detroit Tigers,Toronto Blue Jays,1.0,6.0,Final,Comerica Park,Toronto Blue Jays,Detroit Tigers
+776987,2025-07-27,Regular Season,Detroit Tigers,Toronto Blue Jays,10.0,4.0,Final,Comerica Park,Detroit Tigers,Toronto Blue Jays
+776983,2025-07-27,Regular Season,Boston Red Sox,Los Angeles Dodgers,4.0,3.0,Final,Fenway Park,Boston Red Sox,Los Angeles Dodgers
+776967,2025-07-28,Regular Season,Cincinnati Reds,Los Angeles Dodgers,2.0,5.0,Final,Great American Ball Park,Los Angeles Dodgers,Cincinnati Reds
+776966,2025-07-28,Regular Season,Baltimore Orioles,Toronto Blue Jays,11.0,4.0,Final,Oriole Park at Camden Yards,Baltimore Orioles,Toronto Blue Jays
+776963,2025-07-29,Regular Season,Cincinnati Reds,Los Angeles Dodgers,4.0,5.0,Final,Great American Ball Park,Los Angeles Dodgers,Cincinnati Reds
+776962,2025-07-29,Regular Season,Baltimore Orioles,Toronto Blue Jays,3.0,2.0,Final,Oriole Park at Camden Yards,Baltimore Orioles,Toronto Blue Jays
+778372,2025-07-29,Regular Season,Baltimore Orioles,Toronto Blue Jays,,,Postponed,Oriole Park at Camden Yards,,
+776941,2025-07-30,Regular Season,Cincinnati Reds,Los Angeles Dodgers,5.0,2.0,Final,Great American Ball Park,Cincinnati Reds,Los Angeles Dodgers
+776948,2025-07-30,Regular Season,Baltimore Orioles,Toronto Blue Jays,8.0,9.0,Final,Oriole Park at Camden Yards,Toronto Blue Jays,Baltimore Orioles
+776918,2025-08-01,Regular Season,Tampa Bay Rays,Los Angeles Dodgers,0.0,5.0,Final,George M. Steinbrenner Field,Los Angeles Dodgers,Tampa Bay Rays
+776920,2025-08-01,Regular Season,Toronto Blue Jays,Kansas City Royals,3.0,9.0,Final,Rogers Centre,Kansas City Royals,Toronto Blue Jays
+776900,2025-08-02,Regular Season,Toronto Blue Jays,Kansas City Royals,4.0,2.0,Final,Rogers Centre,Toronto Blue Jays,Kansas City Royals
+776901,2025-08-02,Regular Season,Tampa Bay Rays,Los Angeles Dodgers,4.0,0.0,Final,George M. Steinbrenner Field,Tampa Bay Rays,Los Angeles Dodgers
+776893,2025-08-03,Regular Season,Toronto Blue Jays,Kansas City Royals,4.0,7.0,Final,Rogers Centre,Kansas City Royals,Toronto Blue Jays
+776889,2025-08-03,Regular Season,Tampa Bay Rays,Los Angeles Dodgers,0.0,3.0,Final,George M. Steinbrenner Field,Los Angeles Dodgers,Tampa Bay Rays
+776872,2025-08-04,Regular Season,Colorado Rockies,Toronto Blue Jays,1.0,15.0,Final,Coors Field,Toronto Blue Jays,Colorado Rockies
+776870,2025-08-04,Regular Season,Los Angeles Dodgers,St. Louis Cardinals,2.0,3.0,Final,Dodger Stadium,St. Louis Cardinals,Los Angeles Dodgers
+776858,2025-08-05,Regular Season,Los Angeles Dodgers,St. Louis Cardinals,12.0,6.0,Final,Dodger Stadium,Los Angeles Dodgers,St. Louis Cardinals
+776854,2025-08-05,Regular Season,Colorado Rockies,Toronto Blue Jays,4.0,10.0,Final,Coors Field,Toronto Blue Jays,Colorado Rockies
+776839,2025-08-06,Regular Season,Los Angeles Dodgers,St. Louis Cardinals,3.0,5.0,Final,Dodger Stadium,St. Louis Cardinals,Los Angeles Dodgers
+776836,2025-08-06,Regular Season,Colorado Rockies,Toronto Blue Jays,1.0,20.0,Final,Coors Field,Toronto Blue Jays,Colorado Rockies
+776823,2025-08-08,Regular Season,Los Angeles Dodgers,Toronto Blue Jays,5.0,1.0,Final,Dodger Stadium,Los Angeles Dodgers,Toronto Blue Jays
+776808,2025-08-09,Regular Season,Los Angeles Dodgers,Toronto Blue Jays,9.0,1.0,Final,Dodger Stadium,Los Angeles Dodgers,Toronto Blue Jays
+776788,2025-08-10,Regular Season,Los Angeles Dodgers,Toronto Blue Jays,4.0,5.0,Final,Dodger Stadium,Toronto Blue Jays,Los Angeles Dodgers
+776779,2025-08-11,Regular Season,Los Angeles Angels,Los Angeles Dodgers,7.0,4.0,Final,Angel Stadium,Los Angeles Angels,Los Angeles Dodgers
+776763,2025-08-12,Regular Season,Los Angeles Angels,Los Angeles Dodgers,7.0,6.0,Final,Angel Stadium,Los Angeles Angels,Los Angeles Dodgers
+776768,2025-08-12,Regular Season,Toronto Blue Jays,Chicago Cubs,5.0,1.0,Final,Rogers Centre,Toronto Blue Jays,Chicago Cubs
+776752,2025-08-13,Regular Season,Los Angeles Angels,Los Angeles Dodgers,6.0,5.0,Final,Angel Stadium,Los Angeles Angels,Los Angeles Dodgers
+776757,2025-08-13,Regular Season,Toronto Blue Jays,Chicago Cubs,1.0,4.0,Final,Rogers Centre,Chicago Cubs,Toronto Blue Jays
+776747,2025-08-14,Regular Season,Toronto Blue Jays,Chicago Cubs,2.0,1.0,Final,Rogers Centre,Toronto Blue Jays,Chicago Cubs
+776735,2025-08-15,Regular Season,Toronto Blue Jays,Texas Rangers,6.0,5.0,Final,Rogers Centre,Toronto Blue Jays,Texas Rangers
+776727,2025-08-15,Regular Season,Los Angeles Dodgers,San Diego Padres,3.0,2.0,Final,Dodger Stadium,Los Angeles Dodgers,San Diego Padres
+776717,2025-08-16,Regular Season,Los Angeles Dodgers,San Diego Padres,6.0,0.0,Final,Dodger Stadium,Los Angeles Dodgers,San Diego Padres
+776723,2025-08-16,Regular Season,Toronto Blue Jays,Texas Rangers,14.0,2.0,Final,Rogers Centre,Toronto Blue Jays,Texas Rangers
+776697,2025-08-17,Regular Season,Los Angeles Dodgers,San Diego Padres,5.0,4.0,Final,Dodger Stadium,Los Angeles Dodgers,San Diego Padres
+776710,2025-08-17,Regular Season,Toronto Blue Jays,Texas Rangers,4.0,10.0,Final,Rogers Centre,Texas Rangers,Toronto Blue Jays
+776693,2025-08-18,Regular Season,Colorado Rockies,Los Angeles Dodgers,4.0,3.0,Final,Coors Field,Colorado Rockies,Los Angeles Dodgers
+776694,2025-08-18,Regular Season,Pittsburgh Pirates,Toronto Blue Jays,5.0,2.0,Final,PNC Park,Pittsburgh Pirates,Toronto Blue Jays
+776679,2025-08-19,Regular Season,Pittsburgh Pirates,Toronto Blue Jays,3.0,7.0,Final,PNC Park,Toronto Blue Jays,Pittsburgh Pirates
+776671,2025-08-19,Regular Season,Colorado Rockies,Los Angeles Dodgers,4.0,11.0,Final,Coors Field,Los Angeles Dodgers,Colorado Rockies
+776660,2025-08-20,Regular Season,Colorado Rockies,Los Angeles Dodgers,8.0,3.0,Final,Coors Field,Colorado Rockies,Los Angeles Dodgers
+776661,2025-08-20,Regular Season,Pittsburgh Pirates,Toronto Blue Jays,2.0,1.0,Final,PNC Park,Pittsburgh Pirates,Toronto Blue Jays
+776644,2025-08-21,Regular Season,Colorado Rockies,Los Angeles Dodgers,5.0,9.0,Final,Coors Field,Los Angeles Dodgers,Colorado Rockies
+776636,2025-08-22,Regular Season,San Diego Padres,Los Angeles Dodgers,2.0,1.0,Final,Petco Park,San Diego Padres,Los Angeles Dodgers
+776646,2025-08-22,Regular Season,Miami Marlins,Toronto Blue Jays,2.0,5.0,Final,loanDepot park,Toronto Blue Jays,Miami Marlins
+776617,2025-08-23,Regular Season,San Diego Padres,Los Angeles Dodgers,5.0,1.0,Final,Petco Park,San Diego Padres,Los Angeles Dodgers
+776630,2025-08-23,Regular Season,Miami Marlins,Toronto Blue Jays,6.0,7.0,Final,loanDepot park,Toronto Blue Jays,Miami Marlins
+776614,2025-08-24,Regular Season,Miami Marlins,Toronto Blue Jays,5.0,3.0,Final,loanDepot park,Miami Marlins,Toronto Blue Jays
+776603,2025-08-24,Regular Season,San Diego Padres,Los Angeles Dodgers,2.0,8.0,Final,Petco Park,Los Angeles Dodgers,San Diego Padres
+776594,2025-08-25,Regular Season,Los Angeles Dodgers,Cincinnati Reds,7.0,0.0,Final,Dodger Stadium,Los Angeles Dodgers,Cincinnati Reds
+776596,2025-08-25,Regular Season,Toronto Blue Jays,Minnesota Twins,10.0,4.0,Final,Rogers Centre,Toronto Blue Jays,Minnesota Twins
+776582,2025-08-26,Regular Season,Toronto Blue Jays,Minnesota Twins,5.0,7.0,Final,Rogers Centre,Minnesota Twins,Toronto Blue Jays
+776574,2025-08-26,Regular Season,Los Angeles Dodgers,Cincinnati Reds,6.0,3.0,Final,Dodger Stadium,Los Angeles Dodgers,Cincinnati Reds
+776562,2025-08-27,Regular Season,Los Angeles Dodgers,Cincinnati Reds,5.0,1.0,Final,Dodger Stadium,Los Angeles Dodgers,Cincinnati Reds
+776567,2025-08-27,Regular Season,Toronto Blue Jays,Minnesota Twins,9.0,8.0,Final,Rogers Centre,Toronto Blue Jays,Minnesota Twins
+776534,2025-08-29,Regular Season,Los Angeles Dodgers,Arizona Diamondbacks,0.0,3.0,Final,Dodger Stadium,Arizona Diamondbacks,Los Angeles Dodgers
+776546,2025-08-29,Regular Season,Toronto Blue Jays,Milwaukee Brewers,2.0,7.0,Final,Rogers Centre,Milwaukee Brewers,Toronto Blue Jays
+776527,2025-08-30,Regular Season,Toronto Blue Jays,Milwaukee Brewers,1.0,4.0,Final,Rogers Centre,Milwaukee Brewers,Toronto Blue Jays
+776523,2025-08-30,Regular Season,Los Angeles Dodgers,Arizona Diamondbacks,1.0,6.0,Final,Dodger Stadium,Arizona Diamondbacks,Los Angeles Dodgers
+776515,2025-08-31,Regular Season,Toronto Blue Jays,Milwaukee Brewers,8.0,4.0,Final,Rogers Centre,Toronto Blue Jays,Milwaukee Brewers
+776509,2025-08-31,Regular Season,Los Angeles Dodgers,Arizona Diamondbacks,5.0,4.0,Final,Dodger Stadium,Los Angeles Dodgers,Arizona Diamondbacks
+776503,2025-09-01,Regular Season,Cincinnati Reds,Toronto Blue Jays,5.0,4.0,Final,Great American Ball Park,Cincinnati Reds,Toronto Blue Jays
+776496,2025-09-02,Regular Season,Pittsburgh Pirates,Los Angeles Dodgers,9.0,7.0,Final,PNC Park,Pittsburgh Pirates,Los Angeles Dodgers
+776491,2025-09-02,Regular Season,Cincinnati Reds,Toronto Blue Jays,9.0,12.0,Final,Great American Ball Park,Toronto Blue Jays,Cincinnati Reds
+776475,2025-09-03,Regular Season,Cincinnati Reds,Toronto Blue Jays,9.0,13.0,Final,Great American Ball Park,Toronto Blue Jays,Cincinnati Reds
+776479,2025-09-03,Regular Season,Pittsburgh Pirates,Los Angeles Dodgers,3.0,0.0,Final,PNC Park,Pittsburgh Pirates,Los Angeles Dodgers
+776461,2025-09-04,Regular Season,Pittsburgh Pirates,Los Angeles Dodgers,5.0,3.0,Final,PNC Park,Pittsburgh Pirates,Los Angeles Dodgers
+776457,2025-09-05,Regular Season,New York Yankees,Toronto Blue Jays,1.0,7.0,Final,Yankee Stadium,Toronto Blue Jays,New York Yankees
+776454,2025-09-05,Regular Season,Baltimore Orioles,Los Angeles Dodgers,2.0,1.0,Final,Oriole Park at Camden Yards,Baltimore Orioles,Los Angeles Dodgers
+776443,2025-09-06,Regular Season,Baltimore Orioles,Los Angeles Dodgers,4.0,3.0,Final,Oriole Park at Camden Yards,Baltimore Orioles,Los Angeles Dodgers
+776436,2025-09-06,Regular Season,New York Yankees,Toronto Blue Jays,3.0,1.0,Final,Yankee Stadium,New York Yankees,Toronto Blue Jays
+776423,2025-09-07,Regular Season,New York Yankees,Toronto Blue Jays,4.0,3.0,Final,Yankee Stadium,New York Yankees,Toronto Blue Jays
+776427,2025-09-07,Regular Season,Baltimore Orioles,Los Angeles Dodgers,2.0,5.0,Final,Oriole Park at Camden Yards,Los Angeles Dodgers,Baltimore Orioles
+776408,2025-09-08,Regular Season,Los Angeles Dodgers,Colorado Rockies,3.0,1.0,Final,Dodger Stadium,Los Angeles Dodgers,Colorado Rockies
+776393,2025-09-09,Regular Season,Toronto Blue Jays,Houston Astros,4.0,3.0,Final,Rogers Centre,Toronto Blue Jays,Houston Astros
+776389,2025-09-09,Regular Season,Los Angeles Dodgers,Colorado Rockies,7.0,2.0,Final,Dodger Stadium,Los Angeles Dodgers,Colorado Rockies
+776385,2025-09-10,Regular Season,Toronto Blue Jays,Houston Astros,2.0,3.0,Final,Rogers Centre,Houston Astros,Toronto Blue Jays
+776380,2025-09-10,Regular Season,Los Angeles Dodgers,Colorado Rockies,9.0,0.0,Final,Dodger Stadium,Los Angeles Dodgers,Colorado Rockies
+776369,2025-09-11,Regular Season,Toronto Blue Jays,Houston Astros,6.0,0.0,Final,Rogers Centre,Toronto Blue Jays,Houston Astros
+776353,2025-09-12,Regular Season,Toronto Blue Jays,Baltimore Orioles,6.0,1.0,Final,Rogers Centre,Toronto Blue Jays,Baltimore Orioles
+776350,2025-09-12,Regular Season,San Francisco Giants,Los Angeles Dodgers,5.0,1.0,Final,Oracle Park,San Francisco Giants,Los Angeles Dodgers
+776343,2025-09-13,Regular Season,Toronto Blue Jays,Baltimore Orioles,5.0,4.0,Final,Rogers Centre,Toronto Blue Jays,Baltimore Orioles
+776328,2025-09-13,Regular Season,San Francisco Giants,Los Angeles Dodgers,7.0,13.0,Final,Oracle Park,Los Angeles Dodgers,San Francisco Giants
+776325,2025-09-14,Regular Season,San Francisco Giants,Los Angeles Dodgers,2.0,10.0,Final,Oracle Park,Los Angeles Dodgers,San Francisco Giants
+776322,2025-09-14,Regular Season,Toronto Blue Jays,Baltimore Orioles,11.0,2.0,Final,Rogers Centre,Toronto Blue Jays,Baltimore Orioles
+776316,2025-09-15,Regular Season,Tampa Bay Rays,Toronto Blue Jays,1.0,2.0,Final,George M. Steinbrenner Field,Toronto Blue Jays,Tampa Bay Rays
+776311,2025-09-15,Regular Season,Los Angeles Dodgers,Philadelphia Phillies,5.0,6.0,Final,Dodger Stadium,Philadelphia Phillies,Los Angeles Dodgers
+776305,2025-09-16,Regular Season,Tampa Bay Rays,Toronto Blue Jays,5.0,6.0,Final,George M. Steinbrenner Field,Toronto Blue Jays,Tampa Bay Rays
+776297,2025-09-16,Regular Season,Los Angeles Dodgers,Philadelphia Phillies,6.0,9.0,Final,Dodger Stadium,Philadelphia Phillies,Los Angeles Dodgers
+776290,2025-09-17,Regular Season,Tampa Bay Rays,Toronto Blue Jays,2.0,1.0,Final,George M. Steinbrenner Field,Tampa Bay Rays,Toronto Blue Jays
+776280,2025-09-17,Regular Season,Los Angeles Dodgers,Philadelphia Phillies,5.0,0.0,Final,Dodger Stadium,Los Angeles Dodgers,Philadelphia Phillies
+776271,2025-09-18,Regular Season,Los Angeles Dodgers,San Francisco Giants,2.0,1.0,Final,Dodger Stadium,Los Angeles Dodgers,San Francisco Giants
+776269,2025-09-18,Regular Season,Tampa Bay Rays,Toronto Blue Jays,4.0,0.0,Final,George M. Steinbrenner Field,Tampa Bay Rays,Toronto Blue Jays
+776260,2025-09-19,Regular Season,Kansas City Royals,Toronto Blue Jays,20.0,1.0,Final,Kauffman Stadium,Kansas City Royals,Toronto Blue Jays
+776256,2025-09-19,Regular Season,Los Angeles Dodgers,San Francisco Giants,6.0,3.0,Final,Dodger Stadium,Los Angeles Dodgers,San Francisco Giants
+776245,2025-09-20,Regular Season,Kansas City Royals,Toronto Blue Jays,2.0,1.0,Final,Kauffman Stadium,Kansas City Royals,Toronto Blue Jays
+776233,2025-09-20,Regular Season,Los Angeles Dodgers,San Francisco Giants,7.0,5.0,Final,Dodger Stadium,Los Angeles Dodgers,San Francisco Giants
+776229,2025-09-21,Regular Season,Kansas City Royals,Toronto Blue Jays,5.0,8.0,Final,Kauffman Stadium,Toronto Blue Jays,Kansas City Royals
+776227,2025-09-21,Regular Season,Los Angeles Dodgers,San Francisco Giants,1.0,3.0,Final,Dodger Stadium,San Francisco Giants,Los Angeles Dodgers
+776217,2025-09-23,Regular Season,Toronto Blue Jays,Boston Red Sox,1.0,4.0,Final,Rogers Centre,Boston Red Sox,Toronto Blue Jays
+776213,2025-09-23,Regular Season,Arizona Diamondbacks,Los Angeles Dodgers,5.0,4.0,Final,Chase Field,Arizona Diamondbacks,Los Angeles Dodgers
+776206,2025-09-24,Regular Season,Toronto Blue Jays,Boston Red Sox,1.0,7.0,Final,Rogers Centre,Boston Red Sox,Toronto Blue Jays
+776193,2025-09-24,Regular Season,Arizona Diamondbacks,Los Angeles Dodgers,4.0,5.0,Final,Chase Field,Los Angeles Dodgers,Arizona Diamondbacks
+776186,2025-09-25,Regular Season,Toronto Blue Jays,Boston Red Sox,6.0,1.0,Final,Rogers Centre,Toronto Blue Jays,Boston Red Sox
+776185,2025-09-25,Regular Season,Arizona Diamondbacks,Los Angeles Dodgers,0.0,8.0,Final,Chase Field,Los Angeles Dodgers,Arizona Diamondbacks
+776177,2025-09-26,Regular Season,Toronto Blue Jays,Tampa Bay Rays,4.0,2.0,Final,Rogers Centre,Toronto Blue Jays,Tampa Bay Rays
+776168,2025-09-26,Regular Season,Seattle Mariners,Los Angeles Dodgers,2.0,3.0,Final,T-Mobile Park,Los Angeles Dodgers,Seattle Mariners
+776150,2025-09-27,Regular Season,Seattle Mariners,Los Angeles Dodgers,3.0,5.0,Final,T-Mobile Park,Los Angeles Dodgers,Seattle Mariners
+776159,2025-09-27,Regular Season,Toronto Blue Jays,Tampa Bay Rays,5.0,1.0,Final,Rogers Centre,Toronto Blue Jays,Tampa Bay Rays
+776139,2025-09-28,Regular Season,Seattle Mariners,Los Angeles Dodgers,1.0,6.0,Final,T-Mobile Park,Los Angeles Dodgers,Seattle Mariners
+776145,2025-09-28,Regular Season,Toronto Blue Jays,Tampa Bay Rays,13.0,4.0,Final,Rogers Centre,Toronto Blue Jays,Tampa Bay Rays

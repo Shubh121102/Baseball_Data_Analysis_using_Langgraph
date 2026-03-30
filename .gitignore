@@ -1,0 +1,30 @@
+# Virtual environment
+
+myenv/
+
+# Environment variables
+
+.env
+.env.*
+
+# Python cache
+
+**pycache**/
+*.py[cod]
+
+# Jupyter (if used)
+
+.ipynb_checkpoints/
+
+# OS files
+
+.DS_Store
+Thumbs.db
+
+# IDEs
+
+.vscode/
+.idea/
+
+# Scratch files
+Scratch/
