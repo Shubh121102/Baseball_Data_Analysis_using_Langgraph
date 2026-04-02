@@ -73,7 +73,6 @@ Final Answer (Human-readable insight)
 * LangGraph
 * LangChain
 * Pandas
-* Jupyter Notebook
 
 ---
 
@@ -121,14 +120,6 @@ To run the project, command -  py -m src.graph in the terminal
 * AI-powered data assistants
 * Financial or business data analysis tools
 * Any application requiring structured data reasoning
-
----
-
-## 👨‍💻 Who This Is For
-
-* Beginners to intermediate Python developers
-* Aspiring Data Scientists / AI Engineers
-* Anyone interested in **LLMs + data analysis + agent systems**
 
 ---
 
