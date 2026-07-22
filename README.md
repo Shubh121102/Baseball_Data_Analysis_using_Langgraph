@@ -41,7 +41,7 @@ It introduces the concept of **agentic workflows**, where multiple components co
   * Player batting stats
   * Pitching stats
 
-* 🔁 **FastAPI**
+* 🚀 **FastAPI**
   For quick API-endpoint deployments
 
 ---
