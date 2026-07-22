@@ -41,6 +41,9 @@ It introduces the concept of **agentic workflows**, where multiple components co
   * Player batting stats
   * Pitching stats
 
+* 🔁 **FastAPI**
+  For quick API-endpoint deployments
+
 ---
 
 ## 🏗️ Architecture
@@ -64,6 +67,7 @@ Final Answer (Human-readable insight)
 * Converting natural language → **Pandas operations**
 * Building and managing **Pandas DataFrame agents**
 * Implementing **state management and error handling**
+* Deploy the entire workflow as a **FastAPI endpoint**
 
 ---
 
@@ -73,6 +77,7 @@ Final Answer (Human-readable insight)
 * LangGraph
 * LangChain
 * Pandas
+* FastAPI
 
 ---
 
@@ -109,7 +114,7 @@ OPENAI_API_KEY=your_api_key_here
 ### 5. Run the project
 
 ```bash
-To run the project, command -  py -m src.graph in the terminal 
+To run the project, command -  uvicorn main:app --reload
 ```
 
 ---
@@ -134,7 +139,6 @@ This project goes beyond simple prompt engineering and teaches you how to build 
 * Add visualization dashboards (e.g., Streamlit)
 * Expand dataset coverage
 * Improve routing with embeddings instead of keywords
-* Deploy as a web API using FastAPI
 
 ---
 
